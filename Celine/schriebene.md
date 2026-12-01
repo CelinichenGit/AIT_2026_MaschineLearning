@@ -1,0 +1,12 @@
+- cnn bilderarbeitung
+    - Vorherasager
+- Simulationsänderung
+- Ideen zur Daten aufnahme auf realer bahn
+    - Ecken einzeln
+    - Bounderies
+    - einfach runden dauer
+- Ablauf 
+    - Collect
+    - Train
+    - Dagger
+    
