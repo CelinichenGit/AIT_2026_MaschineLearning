@@ -22,7 +22,6 @@ from tools.simulation import Simulation
 #####################################
 
 
-
 #map parameters (realLifeRennstrecke.png resolution)
 vertical_resolution_px = 1200
 horizontal_resolution_px = 1920
@@ -142,11 +141,6 @@ def main():
 
 
             #end: while not simdata["simulation_over"]
-
-
-
-
-
 
 if __name__ == "__main__":
     main()

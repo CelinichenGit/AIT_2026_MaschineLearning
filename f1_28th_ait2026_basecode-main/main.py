@@ -18,7 +18,6 @@ import time
 import copy
 import collections
 
-
 #ip addresses and parameters of vehicles
 from vehicle_config import vehicles
 
